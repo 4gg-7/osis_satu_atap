@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">PEMILIHAN OSIS</string>
+    <string name="smpn_satu_atap">SMPN SATU ATAP</string>
+    <string name="election_title">Pemilihan Ketua OSIS</string>
+    <string name="election_desc">Gunakan hak suaramu untuk masa depan sekolah yang lebih baik.</string>
+    <string name="candidate_list_title">Daftar Kandidat</string>
+    <string name="view_results">Lihat Hasil Suara</string>
+    <string name="vote_button">Berikan Suara</string>
+    <string name="vote_now">BERIKAN SUARA SEKARANG</string>
+    <string name="vision_prefix">Visi: %1$s</string>
+    <string name="mission_prefix">Misi: %1$s</string>
+    <string name="mission_label">Misi &amp; Program Unggulan:</string>
+    <string name="add_candidate">Tambah Kandidat</string>
+    <string name="edit_candidate">Ubah</string>
+    <string name="delete_candidate">Hapus</string>
+    <string name="admin_access">Akses Admin</string>
+    <string name="admin_login_desc">Silahkan login untuk masuk ke mode Admin.</string>
+    <string name="wrong_password">Password Salah!</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="success_save">Berhasil disimpan!</string>
+    <string name="candidate_deleted">Kandidat dihapus</string>
+    <string name="admin_options_title">Opsi Admin: %1$s</string>
+    <string name="confirm_delete_msg">Apakah Anda yakin ingin menghapus %1$s?</string>
+    <string name="enter_password">Masukkan Password Admin</string>
+    <string name="login_admin">LOGIN ADMIN</string>
+    <string name="logout_admin">LOGOUT ADMIN</string>
+    <string name="error_empty_fields">Harap isi semua kolom!</string>
+    <string name="reset_data">RESET SEMUA DATA</string>
+    <string name="swipe_hint">Geser untuk melihat kandidat lain</string>
+    <string name="label_ketua">KETUA</string>
+    <string name="label_wakil">WAKIL</string>
+
+    <!-- Strings for Add Candidate Dialog -->
+    <string name="select_candidate_photo">Pilih Foto Kandidat</string>
+    <string name="select_photo_ketua">Foto Ketua</string>
+    <string name="select_photo_wakil">Foto Wakil</string>
+    <string name="full_name_hint">Nama Lengkap</string>
+    <string name="name_ketua_hint">Nama Ketua</string>
+    <string name="name_wakil_hint">Nama Wakil</string>
+    <string name="vision_hint">Visi Singkat</string>
+    <string name="mission_hint">Misi &amp; Program Kerja</string>
+    <string name="candidate_number_hint">Nomor Urut (Contoh: 01)</string>
+    <string name="candidate_number_label">PASLON %1$s</string>
+    <string name="select_theme_color">Pilih Warna Tema Paslon</string>
+
+    <!-- Verifikasi Pilihan Suara -->
+    <string name="confirm_vote_title">Konfirmasi Pilihan</string>
+    <string name="confirm_vote_msg">Apakah Anda yakin ingin memberikan suara kepada PASLON %1$s (%2$s &amp; %3$s)?\n\nSuara yang sudah dikirim tidak dapat diubah kembali.</string>
+    <string name="yes_vote">YA, SAYA YAKIN</string>
+</resources>

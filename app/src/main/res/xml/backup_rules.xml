@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Menyertakan data paslon dan perolehan suara -->
+    <include domain="sharedpref" path="osis_pref.xml"/>
+
+    <!-- Menyertakan foto-foto kandidat yang disimpan di memori internal -->
+    <include domain="file" path="."/>
+</full-backup-content>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Branding Warna OSIS Nasional -->
+    <color name="primary">#003366</color> <!-- Biru Navy OSIS -->
+    <color name="primary_dark">#002244</color>
+    <color name="primary_light">#E3F2FD</color>
+
+    <color name="secondary">#F9C804</color> <!-- Kuning Emas OSIS -->
+    <color name="secondary_dark">#C49B00</color>
+
+    <!-- Warna Aksen (Bisa Anda ubah sesuai warna seragam sekolah) -->
+    <color name="accent_blue">#1976D2</color>
+    <color name="accent_blue_light">#BBDEFB</color>
+
+    <!-- Warna Status & Background -->
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+
+    <!-- Warna Teks -->
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="shadow_color">#12000000</color>
+</resources>

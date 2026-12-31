@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Backup data paslon dan foto ke Cloud -->
+        <include domain="sharedpref" path="osis_pref.xml"/>
+        <include domain="file" path="."/>
+    </cloud-backup>
+    <device-transfer>
+        <!-- Transfer data paslon dan foto saat pindah perangkat -->
+        <include domain="sharedpref" path="osis_pref.xml"/>
+        <include domain="file" path="."/>
+    </device-transfer>
+</data-extraction-rules>
